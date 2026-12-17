@@ -5,3 +5,8 @@ server=[
 ]
 
 print(server)
+print(server[1])
+server.append("192.168.1.4")
+server.remove(server[2])
+print(len(server))
+print(server)
